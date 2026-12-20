@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20 02:57",
+  "version": "2026-12-20 03:39",
   "mods": [
     {
       "name": "Antigravity.CSM.CoopStateSync",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Antigravity.CSM.NetToolsSync",
-      "sha256": "2BA24369C7EA9F67F8A8399CA7918B42F33FA24FD628467800CA44F991441932"
+      "sha256": "CA3C76D8EB04C8E82A00C58C1C28875F8603E1C66D7F52EC1535C4A47F4CFD36"
     },
     {
       "name": "Antigravity.CSM.PropTreeAnarchySync",
