@@ -1,0 +1,33 @@
+{
+  "version": "2026-12-20 02:57",
+  "mods": [
+    {
+      "name": "Antigravity.CSM.CoopStateSync",
+      "sha256": "6C4A0D9311F83BAEE2E3B79EECA0671A0F0C1B7AD4853FC8751173A765C5BF43"
+    },
+    {
+      "name": "Antigravity.CSM.DlcBitMaskFix",
+      "sha256": "03B0052A6D3C76E21FACE7076DF825E3116CDFFB42AD28B5DCF5EDC1BFBECD06"
+    },
+    {
+      "name": "Antigravity.CSM.DlcSync",
+      "sha256": "AF9B9B7F1696974BC6FD37FD2B3F9604FD9FA81121055B7EE119643ED4F7DAFE"
+    },
+    {
+      "name": "Antigravity.CSM.IMTSync",
+      "sha256": "8CA5DF408884D910AEEEDEA05B7BE9E0F370A31CFCD730FFA2FFB4D9A238832F"
+    },
+    {
+      "name": "Antigravity.CSM.MoveItSync",
+      "sha256": "ACAF410B994A31389698463F9C4A754822142688B343BADA0486ED3B7FF94A5C"
+    },
+    {
+      "name": "Antigravity.CSM.NetToolsSync",
+      "sha256": "2BA24369C7EA9F67F8A8399CA7918B42F33FA24FD628467800CA44F991441932"
+    },
+    {
+      "name": "Antigravity.CSM.PropTreeAnarchySync",
+      "sha256": "ADEE72185873CE1DF92241E3FC0962F64B508A0A0F911D82F759A0B35F60B734"
+    }
+  ]
+}
